@@ -1,0 +1,12 @@
+{
+  "expo": {
+    "name": "Уруй.Учёба",
+    "slug": "urui-ucheba",
+    "version": "0.1.0",
+    "platforms": ["ios"],
+    "orientation": "portrait",
+    "ios": {
+      "bundleIdentifier": "dev.uruicode.ucheba"
+    }
+  }
+}
