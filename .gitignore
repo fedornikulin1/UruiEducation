@@ -10,3 +10,5 @@ dist/
 *.p12
 *.mobileprovision
 credentials.json
+.urui/
+__pycache__/
